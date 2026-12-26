@@ -1,0 +1,12 @@
+{
+  "reset": "Reset",
+  "error": "Check the input and try again.",
+  "source": "Input",
+  "protocol": "Protocol",
+  "host": "Host",
+  "port": "Port",
+  "path": "Path",
+  "fragment": "Fragment",
+  "params": "Query parameters",
+  "hint": "Paste a complete HTTP or HTTPS address. Query values are decoded individually. Leave private links and access tokens out."
+}

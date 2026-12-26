@@ -1,0 +1,22 @@
+---
+import Tool from '../tools/url-parser/Tool.astro';
+import '../styles.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>URL Parser</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>URL Parser</h1>
+        <p>Split a web address into protocol, host, port, path, query parameters and fragment. Inspect repeated parameters without visiting the link.</p>
+        <a href="https://xnian.app/text/url-parser/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=url_parser">Try the live online demo</a>
+      </header>
+      <Tool locale="en" />
+    </main>
+  </body>
+</html>
